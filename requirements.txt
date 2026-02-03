@@ -1,0 +1,10 @@
+torch
+torchvision
+pydicom
+numpy
+scipy
+pyyaml
+pytest
+tqdm
+pandas
+scikit-learn

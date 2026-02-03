@@ -1,0 +1,14 @@
+data:
+  data_dir: "/Users/vijayrakeshreddybandela/Downloads/SiemensSpectro"
+  val_split: 0.2
+  input_shape: [64, 128, 128] # D, H, W
+  batch_size: 2
+  num_workers: 0 # for Mac dev
+
+training:
+  epochs: 2
+  learning_rate: 0.001
+  save_dir: "output/checkpoints"
+  
+model:
+  name: "Simple3DCNN"
